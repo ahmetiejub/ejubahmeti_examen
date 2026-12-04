@@ -1,6 +1,7 @@
 # Candidate
 
 ## name
-ahmeti
+Ejub Ahmeti
+
 ## date
-04/12/2026
+2026-12-04
